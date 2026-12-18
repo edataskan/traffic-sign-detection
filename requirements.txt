@@ -1,0 +1,13 @@
+# Sürümleri Colab'da `pip list | grep -E "ultralytics|torch|torchvision|sahi|pycocotools"` ile kontrol edip sabitle.
+ultralytics
+torch
+torchvision
+sahi
+pycocotools
+pandas
+numpy
+matplotlib
+Pillow
+opencv-python
+PyYAML
+kagglehub

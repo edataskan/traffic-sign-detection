@@ -1,0 +1,10 @@
+# Büyük dosyalar ve veri
+*.pt
+*.zip
+*.mp4
+dataset/
+tt100k_sub/
+tt100k_tiles/
+runs/
+__pycache__/
+.ipynb_checkpoints/
